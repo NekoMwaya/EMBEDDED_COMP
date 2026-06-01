@@ -1,0 +1,27 @@
+# Environments
+.env
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Sensitive credentials, scripts & tokens
+google_token.json
+acad_session.json
+client_secret_*.json
+testing_multiple_ACAD.py
+
+# Logs, outputs & temporary JSON files
+captured_requests.json
+query_result.json
+raw_data_*.json
+
+# OS specific
+.DS_Store
+Thumbs.db
